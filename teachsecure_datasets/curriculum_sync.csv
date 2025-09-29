@@ -1,0 +1,8 @@
+threat_category,prevalence_score,curriculum_coverage,synchronization_index
+Ransomware,0.92,0.94,0.963
+Phishing,0.88,0.91,0.945
+Supply_Chain_Attacks,0.76,0.78,0.847
+Cloud_Security_Threats,0.84,0.86,0.895
+IoT_Vulnerabilities,0.71,0.73,0.812
+AI_ML_Security,0.69,0.71,0.789
+Mobile_Threats,0.79,0.82,0.856

@@ -1,0 +1,6 @@
+domain,historical_score_mean,historical_score_std,current_threats_mean,current_threats_std,learning_gain_pct,currency_weight
+Malware_Analysis,72.3,8.4,89.7,6.2,24.1,0.92
+APT_Identification,65.8,9.1,86.4,7.3,31.3,0.95
+Incident_Response,78.1,7.6,91.2,5.8,16.8,0.88
+Network_Forensics,69.4,8.9,84.6,6.7,21.9,0.9
+Social_Engineering,75.2,6.8,88.9,5.4,18.2,0.87

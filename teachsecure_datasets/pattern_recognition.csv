@@ -1,0 +1,11 @@
+mitre_tactic,recognition_accuracy_pct,accuracy_std,confidence_score,confidence_std,weighted_accuracy
+Initial_Access,91.7,4.3,0.89,0.08,81.6
+Execution,88.4,5.1,0.86,0.09,76.0
+Persistence,85.9,5.8,0.83,0.11,71.3
+Privilege_Escalation,82.3,6.4,0.78,0.12,64.2
+Defense_Evasion,79.6,7.2,0.74,0.13,58.9
+Credential_Access,86.7,5.5,0.82,0.1,71.1
+Discovery,89.1,4.9,0.85,0.09,75.7
+Lateral_Movement,83.8,6.1,0.8,0.11,67.0
+Collection,87.2,5.3,0.84,0.1,73.2
+Exfiltration,84.5,5.9,0.81,0.11,68.4

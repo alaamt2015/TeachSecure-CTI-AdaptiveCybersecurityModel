@@ -1,0 +1,7 @@
+domain,trained_scenarios_pct,trained_std,novel_scenarios_pct,novel_std,transfer_coefficient
+Threat_Modeling,87.4,6.2,79.3,7.8,0.907
+Risk_Assessment,84.6,5.9,76.8,6.4,0.908
+Incident_Response,89.2,5.4,74.5,8.1,0.835
+Digital_Forensics,82.7,7.1,68.9,9.2,0.833
+Penetration_Testing,85.3,6.8,69.7,8.5,0.817
+Compliance_Auditing,81.9,6.5,71.2,7.9,0.869

@@ -1,0 +1,7 @@
+domain,detection_accuracy_pct,response_time_seconds,false_positive_rate,true_positive_rate
+Network_Security,94.2,1.8,0.032,0.942
+Malware_Analysis,92.7,2.3,0.045,0.927
+Incident_Response,88.4,3.1,0.078,0.884
+Access_Control,85.9,2.7,0.092,0.859
+Data_Protection,83.2,3.5,0.118,0.832
+Social_Engineering,78.9,4.2,0.156,0.789
